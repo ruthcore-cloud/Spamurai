@@ -1,9 +1,9 @@
 # Spamurai
 
-[![Cover](https://shields.io)](assets/cover%20image.jpg)
-[![Pipeline](https://shields.io)](assets/pipeline.jpg)
-[![Demo](https://shields.io)](assets/dashboard.jpg)
-[![License](https://shields.io)](LICENSE)
+[![Cover](https://img.shields.io/badge/Visual-Cover-blue)](assets/cover%20image.jpg)
+[![Pipeline](https://img.shields.io/badge/Architecture-NLP_Pipeline-purple)](assets/pipeline.jpg)
+[![Demo](https://img.shields.io/badge/UI-Streamlit_Demo-green)](assets/dashboard.jpg)
+[![License](https://img.shields.io/badge/License-MIT-orange)](LICENSE)
 
 **Slices through junk texts before they hit your inbox.**
 
