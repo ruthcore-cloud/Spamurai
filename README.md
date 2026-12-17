@@ -54,9 +54,8 @@ Spamurai/
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/ruthcore-cloud/Spamurai.git
    cd Spamurai
-
    ```
 
 2. **Install dependencies:**
